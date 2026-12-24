@@ -61,3 +61,11 @@ Only **Tempered Monsters** (purple outline in High Rank Investigations, Field Su
 - **Co-op Host Range:** `RL ± (10 + 0.1 * RL)` (e.g., RL 150 summons RL 125–175).
 - **Invader Range:** `RL - 0.1 * RL` to `RL + 20 + 0.1 * RL`.
 - Interactive Rune & Summon Range Calculator: https://bosssheet.com/elden-ring/rune-and-summon-calculator/
+
+## GTA 6 — Safe Codes, Missables & 100% Completion Weight Math
+
+- **15 Verified Fixed Safe & Keypad Codes + 3 Randomized Bank Rules:** [GTA 6 Safe & Keypad Codes Instant Finder](https://bosssheet.com/gta-6/safe-and-keypad-codes/)
+  - Fixed examples: Brooks Boatworks (`6823`), Kingpin Bowling (`0300`), La Cascara Motel (`6969`), Nova Auto Junkyard / M7 Hideout (`7777`), Southern Grassrivers Trailer (`44017`), Pelican Valley Outpost (`0072`).
+  - Randomized per save (no universal static code): Lombank (Ocean Beach), Fleeca Bank (Tequesta), Fleeca Bank (Key Lento).
+- **35-Task 100% Completion Formula:** `50% (91 Story) + 6% (100 Optional) + 3% (39 Gang Ops) + 32 × (41/32)% = 100.0%` — [GTA 6 100% Completion Calculator](https://bosssheet.com/gta-6/100-percent-completion-calculator/)
+- **Chapter 1–5 Point-of-No-Return Cutoffs & Criminal Profile Ending Planner:** [GTA 6 Chapter Checklist & Ending Calculator](https://bosssheet.com/gta-6/chapter-checklist-and-ending-calculator/)
