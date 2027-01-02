@@ -1,6 +1,6 @@
 # Game Math Formulas & Endgame Cheat Sheets
 
-A clean, open reference of verified in-game formulas and quick-lookup tables for **Monster Hunter Wilds**, **Path of Exile 2**, **Minecraft (Java 1.21)**, **Stardew Valley 1.6**, and **Elden Ring**.
+A clean, open reference of verified in-game formulas and quick-lookup tables for **Monster Hunter Wilds**, **Path of Exile 2**, **Minecraft (Java 1.21)**, **Stardew Valley 1.6**, **Elden Ring**, **GTA 6**, **Witchbrook**, and **Persona 4 Revival & Golden**.
 
 ---
 
@@ -70,3 +70,49 @@ Only **Tempered Monsters** (purple outline in High Rank Investigations, Field Su
   - Includes Illegal Operations (`6823`, `0300`, `6969`, `7777`, `031462`), Presidential Cold War Bunker (`010317` / `2975`), IAA Black Site (`085355` / `090607`), and all 6 Secret Vehicle Garages (`92665`, `092319`, `360782`, `6156`, `2727`, `120113`).
 - **35-Task 100% Completion Formula:** `50% (91 Story) + 6% (100 Optional) + 3% (39 Gang Ops) + 32 × (41/32)% = 100.0%` — [GTA 6 100% Completion Calculator](https://bosssheet.com/gta-6/100-percent-completion-calculator/)
 - **16 Chapter 1–5 Point-of-No-Return Cutoffs & Criminal Profile Ending Planner:** [GTA 6 Chapter Checklist & Ending Calculator](https://bosssheet.com/gta-6/chapter-checklist-and-ending-calculator/)
+
+
+---
+
+## Witchbrook — Crossplay Matrix, Squad Cost Math & 10 Revealed Birthdays (Jan 28, 2027)
+
+- **Release Date & Price:** **January 28, 2027** · **$24.99 USD** digital across PC (Steam / Microsoft Store), Xbox Series X|S, Xbox One, PS5, Nintendo Switch 2, and Nintendo Switch.
+- **Multiplayer & Cross-Gen Rules (Up to 4 Players Online, No Couch Split-Screen):**
+  - **Nintendo Switch 1 ↔ Switch 2:** Cross-gen online co-op supported.
+  - **Xbox Series X|S ↔ Xbox One ↔ PC (Microsoft Store / Game Pass):** Included **Day One on Game Pass** ($0 extra for subscribers; 4-player Game Pass squad = $0 upfront vs. $99.96 standalone).
+  - **PC (Steam) & PS5:** Online co-op within platform ecosystem at launch (no full cross-platform crossplay confirmed at launch).
+- Interactive Crossplay, Squad Cost & Countdown Checker: [Witchbrook Crossplay & Release Checker](https://bosssheet.com/witchbrook/multiplayer-crossplay-and-release-checker/)
+
+### Officially Revealed Romanceable Covenmates (10 of 11 Pre-Launch)
+
+| Character | Birthday | Mossport Address | Role / Hangout |
+| :--- | :---: | :--- | :--- |
+| **Leif Blomgren** | Spring 18 | 3 Marble Road | Herbalist · Greenhouses & Mossport Market |
+| **Cormac Fitzroy** | Summer 7 | 1 Whitecap Esplanade | Coastal Painter · The Briny Brush Art Shop |
+| **Pip Marin** | Summer 12 | 2 Fresnel Road | Witch-Mechanic · Harbor Workshop |
+| **Vivi Barcenas** | Summer 25 | 1 Shadhollow Forest | Wildlife Tracker · Shadhollow Forest |
+| **Hana Satō** | Autumn 2 | 1 Pepper Street | Fashion · Calico (Boardwalk Clothing Shop) |
+| **Kiara Chandra** | Autumn 15 | 2 Casterwick Avenue | Post-Grad Arcane Arts · Evening Campus |
+| **Evadne Gladwin** | Autumn 23 | 1 Coracle Road | Fellow Student · Mossport Town & Campus |
+| **Eli Ivers** | Winter 4 | 2 Adelard Cross | Post-Grad Editor · Witchbrook Oracle Office |
+| **Klaus Landry** | Winter 13 | 4 Adelard Cross | Bookish Adventurer · Campus Reading Nooks |
+| **Ann Cotton** | Winter 21 | 6 Ori Lane | Mossport Resident · Ori Lane |
+
+- *(Covenmate #11 reveals on launch day, Jan 28, 2027.)*
+- Full filterable character roster & 28-day 4-season calendar: [Witchbrook Romance & Birthdays](https://bosssheet.com/witchbrook/romance-and-character-gifts/) · [Witchbrook Calendar & Classes Planner](https://bosssheet.com/witchbrook/calendar-and-classes-planner/)
+
+---
+
+## Persona 4 Revival & Golden — 204-Persona 2-Body & 3-Body Fusion Math + Cutoffs
+
+- **Persona 4 Revival Launch:** **February 18, 2027** on PC (Steam / MS Store), PS5 & Xbox Series X|S (**Day One Game Pass**); **May 20, 2027** on Nintendo Switch 2.
+- **Exact Velvet Room Fusion Formulas (204 Personas · 23 Arcanas incl. Aeon & Jester · 17 Special Spreads):**
+  - **2-Body Normal (Different Arcanas):** Look up target Arcana on the 23×23 chart, compute `floor((Base Lv A + Base Lv B) / 2) + 1`, and select the **lowest-level Normal Persona** in that Arcana at or above that value (skipping Special multi-body spreads).
+  - **2-Body Same Arcana (Rank Down):** Select the **highest Normal Persona strictly below** `floor((Base Lv A + Base Lv B) / 2)`.
+  - **3-Body (Triangle) Fusion:** Set aside the ingredient with the **highest current level** (breaking ties by Arcana order), fuse the other two on the normal 2-body chart, cross that intermediate Arcana with the set-aside Persona on the triangle chart, and select the lowest Normal Persona at or above `floor((Base Lv A + Base Lv B + Base Lv C) / 3) + 5`.
+- **Hard Social Link Deadlines & Margaret Empress Chain:**
+  - **Nov 1 (Hard Cutoff):** Tohru Adachi (Jester) Rank 6.
+  - **Nov 3 (Hard Cutoff):** Ryotaro Dojima (Hierophant).
+  - **Dec 22 (Mandatory for Golden Epilogue):** Marie (Aeon) Rank 10 before clearing the December dungeon.
+  - **Margaret (Empress, Zero Time Cost):** Rank 2 `Ippon-Datara (Sukukaja)` → R3 `Matador (Mahama)` → R4 `Gdon (Rampage)` → R5 `Neko Shogun (Bufula)` → R6 `Black Frost (Auto-Sukukaja)` → R7 `Yatagarasu (Megido)` → R8 `Yatsufusa (Mediarama)` → R9 `Ganesha (Tetrakarn)` → R10 `Trumpeter (Mind Charge)`.
+- Interactive 2-Body / 3-Body Fusion Engine & Rainy-Day Schedule: [Persona 4 Fusion Calculator (204 Personas)](https://bosssheet.com/persona-4/fusion-calculator/) · [23-Arcana Social Link Schedule](https://bosssheet.com/persona-4/social-link-schedule/) · [True Ending Checklist](https://bosssheet.com/persona-4/true-ending-checklist/)
